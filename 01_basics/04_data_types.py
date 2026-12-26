@@ -196,7 +196,8 @@ print(f"Tab: Hello\\tWorld → Hello\tWorld")
 print("Quote: She said \"Hi!\"")
 
 # Raw strings
-print(f"\nRaw string: r'C:\\Users\\Name' → {r'C:\Users\Name'}")
+raw_path = r'C:\Users\Name'
+print(f"\nRaw string: r'C:\\Users\\Name' → {raw_path}")
 
 # -----------------------------------------------------------------------------
 # 3. Boolean Type (bool)
