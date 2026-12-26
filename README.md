@@ -266,6 +266,7 @@ Put your skills to the test! Each project includes a **challenge description** (
 | 02 | [**Expense Tracker**](./projects/02_expense_tracker/) | 🟡 Intermediate | Dicts, File I/O (JSON), Functions |
 | 03 | [**Library Management System**](./projects/03_library_management/) | 🟠 Advanced | OOP, Inheritance, Custom Exceptions |
 | 04 | [**Real-time Weather CLI**](./projects/04_weather_cli/) | 🚀 Professional | API Requests, Decorators, Type Hints |
+| 05 | [**Retrying a CSV Export**](./projects/05_csv_retry/) | 🚀 Professional | SQLite, Transactions, Idempotency |
 
 > 💡 **Tip:** Read the project `README.md` first and try to build it on your own before looking at `solution.py`!
 
@@ -292,6 +293,7 @@ Use this checklist to track your learning progress:
 - [ ] **Project 02** — Expense Tracker (Intermediate)
 - [ ] **Project 03** — Library Management System (Advanced)
 - [ ] **Project 04** — Real-time Weather CLI (Professional)
+- [ ] **Project 05** — Retrying a CSV Export (Professional)
 
 ---
 
